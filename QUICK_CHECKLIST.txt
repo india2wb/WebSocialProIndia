@@ -1,0 +1,119 @@
+📋 QUICK SETUP CHECKLIST - Google Sheets Integration
+
+═══════════════════════════════════════════════════════════════
+
+STEP 1: GOOGLE SHEET CREATION ✓
+─────────────────────────────
+□ Created new Google Sheet named "Web Social Pro Leads"
+□ Added column headers in Row 1:
+  A1: Timestamp
+  B1: First Name
+  C1: Last Name
+  D1: Email
+  E1: Phone
+  F1: Service
+  G1: Message
+
+═══════════════════════════════════════════════════════════════
+
+STEP 2: GOOGLE APPS SCRIPT ✓
+──────────────────────────
+□ Opened Extensions > Apps Script in Google Sheet
+□ Copied and pasted the Google Apps Script code
+□ Saved the project
+□ Named project "Web Social Pro - Lead Capture"
+
+═══════════════════════════════════════════════════════════════
+
+STEP 3: DEPLOY WEB APP ✓
+───────────────────────
+□ Clicked "Deploy" → "New Deployment"
+□ Selected Type: "Web app"
+□ Set "Execute as": Your email
+□ Set "Who has access": "Anyone"
+□ Clicked "Deploy"
+□ COPIED the deployment URL:
+
+   Your Script URL: _________________________________
+
+═══════════════════════════════════════════════════════════════
+
+STEP 4: UPDATE WEBSITE HTML ✓
+─────────────────────────────
+□ Opened index.html in a text editor
+□ Found line with: const SCRIPT_URL = '...
+□ Replaced YOUR_SCRIPT_ID with your actual Script ID
+□ Saved the HTML file
+
+Example of corrected line:
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycb...';
+
+═══════════════════════════════════════════════════════════════
+
+STEP 5: TEST ✓
+──────────────
+□ Opened website in browser
+□ Clicked "Get Started"
+□ Filled out test form
+□ Clicked "Send Message"
+□ Saw success message
+□ Checked Google Sheet - data appeared!
+
+═══════════════════════════════════════════════════════════════
+
+SCRIPT URL FORMAT
+─────────────────
+https://script.google.com/macros/s/{YOUR_SCRIPT_ID}/usercopy
+
+Find YOUR_SCRIPT_ID in the deployment URL shown in Google Apps
+Script > Deployments section.
+
+═══════════════════════════════════════════════════════════════
+
+FORM FIELDS CAPTURED
+────────────────────
+✓ Timestamp (auto-captured)
+✓ First Name
+✓ Last Name
+✓ Email Address
+✓ Phone Number (WhatsApp)
+✓ Service Selected
+✓ Message/Details
+
+═══════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING
+───────────────
+If form doesn't submit:
+
+1. Check Script URL is exact copy from deployment
+2. Verify Google Sheet has correct headers
+3. Check browser console (F12) for errors
+4. Try redeploying the Google Apps Script
+5. Make sure "Who has access" is set to "Anyone"
+
+═══════════════════════════════════════════════════════════════
+
+IMPORTANT LINKS
+───────────────
+📊 Google Sheets: https://sheets.google.com
+📜 Google Apps Script: https://script.google.com
+🌐 Your Website: Open index.html in browser
+
+═══════════════════════════════════════════════════════════════
+
+FILES YOU RECEIVED
+──────────────────
+✓ index.html - Your website (EDIT: add Script URL here)
+✓ GoogleAppsScript.js - The script code (COPY to Google)
+✓ SETUP_GUIDE.md - Detailed instructions
+✓ QUICK_CHECKLIST.txt - This file
+
+═══════════════════════════════════════════════════════════════
+
+SUPPORT
+────────
+📧 Email: websocialproindia@gmail.com
+📲 WhatsApp: +91 8900401186
+
+═══════════════════════════════════════════════════════════════
